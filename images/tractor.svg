@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Tractor rental">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F766E"/>
+      <stop offset="70%" stop-color="#115E59"/>
+      <stop offset="70%" stop-color="#3F6212"/>
+      <stop offset="100%" stop-color="#365314"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <circle cx="540" cy="80" r="48" fill="#FDE68A"/>
+  <rect x="168" y="168" width="210" height="92" rx="16" fill="#F8FAFC"/>
+  <rect x="196" y="108" width="118" height="72" rx="12" fill="#ECFDF5"/>
+  <rect x="214" y="124" width="82" height="44" rx="8" fill="#99F6E4"/>
+  <rect x="378" y="188" width="86" height="52" rx="10" fill="#F8FAFC"/>
+  <circle cx="246" cy="286" r="48" fill="#1E293B"/>
+  <circle cx="246" cy="286" r="24" fill="#94A3B8"/>
+  <circle cx="430" cy="300" r="34" fill="#1E293B"/>
+  <circle cx="430" cy="300" r="16" fill="#94A3B8"/>
+  <rect x="378" y="148" width="14" height="48" rx="4" fill="#334155"/>
+</svg>
