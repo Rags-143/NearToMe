@@ -4,6 +4,7 @@ import { useAuth } from '../context/useAuth'
 import type { ManagedListing } from '../types/account'
 import { getEquipmentTypeName } from '../utils/equipment'
 import { getSkillById } from '../utils/skills'
+import { publicAsset } from '../utils/publicAsset'
 import { getVehicleTypeName, listingKindLabel } from '../utils/transport'
 import { ConfirmDialog } from './ConfirmDialog'
 
@@ -27,7 +28,9 @@ export function ManagedListingCard({ listing }: ManagedListingCardProps) {
   return (
     <article className="managed-list__item">
       <img
-        src={listing.listingPhotos?.[0]?.previewUrl || listing.imageSrc}
+        src={publicAsset(
+          listing.listingPhotos?.[0]?.previewUrl || listing.imageSrc,
+        )}
         alt=""
       />
       <div>

@@ -15,6 +15,7 @@ import {
   imageForVehicleType,
   vehicleToFormValues,
 } from '../utils/transport'
+import { publicAsset } from '../utils/publicAsset'
 import { validateDriverForm } from '../utils/validation'
 import { NotFoundPage } from './NotFoundPage'
 
@@ -124,10 +125,10 @@ export function ProviderVehiclesPage() {
           {vehicles.map((vehicle) => (
             <article key={vehicle.id} className="managed-list__item">
               <img
-                src={
+                src={publicAsset(
                   vehicle.photos[0]?.previewUrl ||
-                  imageForVehicleType(vehicle.vehicleTypeId)
-                }
+                    imageForVehicleType(vehicle.vehicleTypeId),
+                )}
                 alt=""
               />
               <div>

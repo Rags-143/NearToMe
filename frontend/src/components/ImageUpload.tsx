@@ -6,6 +6,7 @@ import {
   readImageFile,
   validateImageFile,
 } from '../utils/images'
+import { publicAsset } from '../utils/publicAsset'
 
 interface ImageUploadProps {
   label: string
@@ -93,7 +94,7 @@ export function ImageUpload({
       <div className={`image-upload__previews${kind === 'profile' ? ' image-upload__previews--profile' : ''}`}>
         {images.map((image) => (
           <figure key={image.id} className="image-upload__preview">
-            <img src={image.previewUrl} alt={`${label} preview`} />
+            <img src={publicAsset(image.previewUrl)} alt={`${label} preview`} />
             <figcaption>{image.fileName}</figcaption>
             {multiple ? (
               <button

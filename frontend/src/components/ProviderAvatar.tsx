@@ -1,4 +1,5 @@
 import { profilePhotoSrc } from '../utils/images'
+import { publicAsset } from '../utils/publicAsset'
 import type { StoredImage } from '../types/images'
 
 interface ProviderAvatarProps {
@@ -19,7 +20,7 @@ export function ProviderAvatar({
   return (
     <img
       className={`provider-avatar provider-avatar--${size}`}
-      src={imageSrc}
+      src={publicAsset(imageSrc)}
       alt={`${name} profile photo`}
     />
   )

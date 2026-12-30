@@ -1,3 +1,5 @@
+import { publicAsset } from '../utils/publicAsset'
+
 export interface CategoryChoice {
   id: string
   name: string
@@ -51,7 +53,7 @@ export function CategoryChoiceCards({
               aria-pressed={selected}
               onClick={() => toggle(item.id)}
             >
-              <img src={item.iconSrc} alt="" />
+              <img src={publicAsset(item.iconSrc)} alt="" />
               <span>{item.name}</span>
               {item.description ? <small>{item.description}</small> : null}
             </button>

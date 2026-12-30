@@ -8,6 +8,7 @@ import { useAuth } from '../context/useAuth'
 import { dashboardSkills, skills } from '../data/skills'
 import type { DriverFormValues } from '../types/transport'
 import { listingsForSection } from '../utils/dashboard'
+import { publicAsset } from '../utils/publicAsset'
 import {
   driverProfileToForm,
   emptyDriverForm,
@@ -42,7 +43,7 @@ export function ProviderSkillsPage() {
         <div className="skill-listing-links">
           {selectedSkills.map((skill) => (
             <article key={skill.id} className="dashboard-card">
-              <img src={skill.iconSrc} alt="" className="choice-card__icon" />
+              <img src={publicAsset(skill.iconSrc)} alt="" className="choice-card__icon" />
               <h2>{skill.name}</h2>
               <Link
                 to={

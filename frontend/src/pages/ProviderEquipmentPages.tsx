@@ -13,6 +13,7 @@ import {
   getEquipmentTypeName,
   imageForEquipmentType,
 } from '../utils/equipment'
+import { publicAsset } from '../utils/publicAsset'
 import { NotFoundPage } from './NotFoundPage'
 
 function toEquipmentRecord(
@@ -72,10 +73,10 @@ export function ProviderEquipmentPage() {
           {equipment.map((item) => (
             <article key={item.id} className="managed-list__item">
               <img
-                src={
+                src={publicAsset(
                   item.photos[0]?.previewUrl ||
-                  imageForEquipmentType(item.equipmentTypeId)
-                }
+                    imageForEquipmentType(item.equipmentTypeId),
+                )}
                 alt=""
               />
               <div>

@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import type { Listing } from '../types/marketplace'
 import { listingKindLabel } from '../utils/transport'
+import { publicAsset } from '../utils/publicAsset'
 import { ProviderAvatar } from './ProviderAvatar'
 
 interface ListingCardProps {
@@ -11,7 +12,7 @@ export function ListingCard({ listing }: ListingCardProps) {
   return (
     <article className="listing-card">
       <div className="listing-card__media">
-        <img src={listing.imageSrc} alt={listing.imageAlt} />
+        <img src={publicAsset(listing.imageSrc)} alt={listing.imageAlt} />
         <span className="listing-card__badge">Sample</span>
       </div>
       <div className="listing-card__body">

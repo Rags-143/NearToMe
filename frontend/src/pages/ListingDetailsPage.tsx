@@ -7,6 +7,7 @@ import { getCategoryById, getListingById } from '../utils/listings'
 import { getSkillGroupBySkillId } from '../utils/skills'
 import { getEquipmentTypeName } from '../utils/equipment'
 import { getVehicleTypeName, listingKindLabel } from '../utils/transport'
+import { publicAsset } from '../utils/publicAsset'
 import { NotFoundPage } from './NotFoundPage'
 
 export function ListingDetailsPage() {
@@ -55,13 +56,13 @@ export function ListingDetailsPage() {
 
         <article className="listing-details">
           <div className="listing-details__media">
-            <img src={listing.imageSrc} alt={listing.imageAlt} />
+            <img src={publicAsset(listing.imageSrc)} alt={listing.imageAlt} />
             {listing.listingPhotos.length > 1 ? (
               <div className="listing-gallery">
                 {listing.listingPhotos.map((photo) => (
                   <img
                     key={photo.id}
-                    src={photo.previewUrl}
+                    src={publicAsset(photo.previewUrl)}
                     alt={listing.title}
                   />
                 ))}

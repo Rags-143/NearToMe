@@ -46,7 +46,7 @@ import { RegisterPage } from './pages/RegisterPage'
 
 function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '') || '/'}>
       <AuthProvider>
         <Routes>
           <Route element={<AppLayout />}>
