@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Veeragase">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="100%" stop-color="#7C2D12"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <circle cx="520" cy="80" r="84" fill="#FDBA74" opacity="0.26"/>
+  <circle cx="88" cy="330" r="98" fill="#431407" opacity="0.32"/>
+  <circle cx="320" cy="132" r="36" fill="#FFEDD5"/>
+  <path d="M268 300l28-120h48l28 120z" fill="#FDE68A"/>
+  <path d="M248 188l72 28 72-28-16 40-56-8-56 8z" fill="#F97316"/>
+  <rect x="304" y="80" width="32" height="28" rx="8" fill="#FBBF24"/>
+  <path d="M256 248h128" stroke="#FFF7ED" stroke-width="10" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Chef">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#BE123C"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <circle cx="90" cy="70" r="80" fill="#FB7185" opacity="0.28"/>
+  <circle cx="540" cy="330" r="96" fill="#881337" opacity="0.3"/>
+  <ellipse cx="320" cy="148" rx="92" ry="70" fill="#FFF1F2"/>
+  <rect x="248" y="148" width="144" height="36" rx="10" fill="#FFE4E6"/>
+  <path d="M248 184h144v36c0 20-16 36-36 36h-72c-20 0-36-16-36-36v-36z" fill="#FFF1F2"/>
+  <rect x="214" y="256" width="212" height="88" rx="20" fill="#FFF1F2"/>
+  <rect x="246" y="286" width="148" height="12" rx="6" fill="#FECDD3"/>
+  <rect x="246" y="310" width="96" height="12" rx="6" fill="#FECDD3"/>
+</svg>
